@@ -2,9 +2,13 @@
 Changelog
 =========
 
-1.1.2 (2026-12-02)
+1.1.3 (2026-12-02)
 ------------------
 * Fix bug with temporal test to cast to pl.series
+
+1.1.2 (2026-10-23)
+------------------
+* Bug fix for if the user has duplicate station_ids in metadata
 
 1.1.1 (2026-09-16)
 ------------------
