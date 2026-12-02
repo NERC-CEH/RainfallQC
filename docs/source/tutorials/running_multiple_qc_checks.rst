@@ -254,6 +254,8 @@ My plan is to update this example after some feedback.
             summary_of_qc['total_rows'] = len(all_flags['all_flags_by_row'])
 
             for qc_key in non_rowwise_checks:
+                if qc_key not in all_flags.keys():
+                    continue
                 if isinstance(all_flags[qc_key], list):
                     # sum number of years flagged
                     summary_of_qc[non_rowwise_checks_converter[qc_key]] = sum(item != 0 for item in all_flags[qc_key])
