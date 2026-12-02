@@ -2,6 +2,10 @@
 Changelog
 =========
 
+1.1.2 (2026-12-02)
+------------------
+* Fix bug with temporal test to cast to pl.series
+
 1.1.1 (2026-09-16)
 ------------------
 * Add subhourlyqc to apply_rulebase.py
