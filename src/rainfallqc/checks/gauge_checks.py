@@ -357,7 +357,7 @@ def temporal_bias_test(
 
         # Compute two-sided t-test group array vs population mean
         _, p_val = scipy.stats.ttest_1samp(
-            tg_data,
+            pl.Series(tg_data),
             popmean=overall_mean,
             alternative="two-sided",
         )
